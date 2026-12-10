@@ -51,6 +51,10 @@ const HintContent = styled.div`
   min-width: 200px;
   width: max-content;
   max-width: 90dvw;
+
+  svg {
+    height: 1em;
+  }
 `;
 
 const GlobalHint = styled.div`
